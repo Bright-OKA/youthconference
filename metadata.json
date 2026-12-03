@@ -1,0 +1,6 @@
+{
+  "name": "Kasoa Youth Conference 2026",
+  "description": "Two-day youth gathering companion app for Kasoa Youth Conference 2026 — conference registration, Kasoa Old Market transport planning, direct Q&A with Pastor Esi, and conference administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

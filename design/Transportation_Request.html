@@ -1,0 +1,286 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transport — Kasoa Youth Conference</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="aff8cfd832c110a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#002D92',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#1A44B8',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#7B5800',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FEBF34',
+        'on-secondary-container': '#271900',
+        'tertiary': '#691F00',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFDBCF',
+        'on-tertiary-container': '#380D00',
+        'background': '#FFFFFF',
+        'on-background': '#0B1A3D',
+        'surface': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F6FA',
+        'surface-container': '#EAEEF6',
+        'surface-container-high': '#E2E7F3',
+        'on-surface': '#0B1A3D',
+        'on-surface-variant': '#444653',
+        'outline': '#747685',
+        'outline-variant': '#D5DAE6',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-surface flex flex-col pb-24">
+    <!-- Shared Attendee Header -->
+    <header class="sticky top-0 z-20 px-page-margin py-gutter-md flex items-center justify-between border-b border-outline-variant bg-surface">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-md bg-primary text-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">church</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Kasoa Youth</span>
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Aug 14–15 · 2026</span>
+        </div>
+      </div>
+      <a href="../attendee-home/AttendeeHome.html#announcements" aria-label="View announcements from Pastor Esi" class="relative inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">notifications</span>
+        <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Unread announcements" class="absolute top-3 right-3 inline-block w-2.5 h-2.5 rounded-full bg-secondary-container ring-2 ring-surface"></span>
+      </a>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-xl px-page-margin py-gutter-lg">
+      <!-- Page Title -->
+      <section class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-primary text-headline-lg" aria-hidden="true">directions_bus</span>
+          <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Organized Transport</h1>
+        </div>
+        <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Pickup from <strong>Kasoa Old Market</strong> directly to Kasoa Central Assembly Hall.
+        </p>
+      </section>
+
+      <form class="flex flex-col gap-gutter-lg" onsubmit="event.preventDefault(); document.getElementById(&#39;transport-saved&#39;).classList.remove(&#39;hidden&#39;);">
+        <!-- Core URD Question -->
+        <fieldset class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <legend class="font-headline text-title-md text-on-surface text-pretty" data-design-text-token="title-md">
+            Will you need organized transportation from Kasoa Old Market to the conference venue?
+          </legend>
+          <div class="flex flex-col gap-gutter-sm">
+            <label class="flex items-center gap-gutter-md min-h-12 p-gutter-md rounded-md bg-surface-container-lowest border border-primary cursor-pointer">
+              <input type="radio" name="need_transport" value="yes" checked class="w-5 h-5 text-primary focus:ring-primary" onchange="document.getElementById(&#39;transport-details&#39;).classList.remove(&#39;hidden&#39;)">
+              <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Yes, I need transportation.</span>
+            </label>
+            <label class="flex items-center gap-gutter-md min-h-12 p-gutter-md rounded-md bg-surface-container-lowest border border-outline-variant cursor-pointer">
+              <input type="radio" name="need_transport" value="no" class="w-5 h-5 text-primary focus:ring-primary" onchange="document.getElementById(&#39;transport-details&#39;).classList.add(&#39;hidden&#39;)">
+              <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">No, I will arrange my own transportation.</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Conditional Follow-up Questions -->
+        <div id="transport-details" class="flex flex-col gap-gutter-lg">
+          <!-- Reasons Multi-Select -->
+          <fieldset class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <legend class="font-headline text-title-md text-on-surface text-pretty" data-design-text-token="title-md">
+              Why would you prefer to use the organized transportation from Kasoa Old Market?
+            </legend>
+            <p class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Select all that apply</p>
+            <div class="flex flex-col gap-gutter-sm">
+              <label class="flex items-center gap-gutter-md min-h-12 px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant cursor-pointer">
+                <input type="checkbox" checked class="w-5 h-5 rounded text-primary focus:ring-primary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Transportation is more affordable</span>
+              </label>
+              <label class="flex items-center gap-gutter-md min-h-12 px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant cursor-pointer">
+                <input type="checkbox" class="w-5 h-5 rounded text-primary focus:ring-primary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">I do not know the route to the conference venue</span>
+              </label>
+              <label class="flex items-center gap-gutter-md min-h-12 px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant cursor-pointer">
+                <input type="checkbox" checked class="w-5 h-5 rounded text-primary focus:ring-primary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">I want to travel together with other youth members</span>
+              </label>
+              <label class="flex items-center gap-gutter-md min-h-12 px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant cursor-pointer">
+                <input type="checkbox" class="w-5 h-5 rounded text-primary focus:ring-primary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">I do not have personal transportation</span>
+              </label>
+              <label class="flex items-center gap-gutter-md min-h-12 px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant cursor-pointer">
+                <input type="checkbox" class="w-5 h-5 rounded text-primary focus:ring-primary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">It is more convenient and reliable</span>
+              </label>
+              <label class="flex items-center gap-gutter-md min-h-12 px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant cursor-pointer">
+                <input type="checkbox" class="w-5 h-5 rounded text-primary focus:ring-primary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Safety and security</span>
+              </label>
+              <label class="flex flex-col gap-gutter-xs p-gutter-md rounded-md bg-surface-container-lowest border border-outline-variant">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Other reason (optional)</span>
+                <input type="text" placeholder="Type another reason..." class="w-full min-h-10 px-gutter-md rounded-sm border border-outline-variant text-body-md">
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Seats Needed -->
+          <fieldset class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <legend class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">How many seats will you need?</legend>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <label class="cursor-pointer">
+                <input type="radio" name="seats_type" value="one" checked class="peer sr-only">
+                <div class="min-h-12 rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm flex items-center justify-center text-center peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">One seat (myself)</span>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="seats_type" value="more" class="peer sr-only">
+                <div class="min-h-12 rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm flex items-center justify-center text-center peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">More than one</span>
+                </div>
+              </label>
+            </div>
+            <label class="flex items-center justify-between gap-gutter-md bg-surface-container-lowest border border-outline-variant rounded-md px-gutter-md py-gutter-sm">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Seat quantity</span>
+              <input type="number" min="1" max="10" value="1" class="w-20 min-h-10 text-center font-mono text-title-md rounded-sm border border-outline-variant tabular-nums">
+            </label>
+          </fieldset>
+
+          <!-- Transport Days -->
+          <fieldset class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <legend class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Which day(s) will you need transport?</legend>
+            <div class="grid grid-cols-3 gap-gutter-sm">
+              <label class="cursor-pointer">
+                <input type="radio" name="transport_days" value="day1" class="peer sr-only">
+                <div class="min-h-12 rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-sm py-gutter-sm flex items-center justify-center peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Day 1</span>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="transport_days" value="day2" class="peer sr-only">
+                <div class="min-h-12 rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-sm py-gutter-sm flex items-center justify-center peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Day 2</span>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="transport_days" value="both" checked class="peer sr-only">
+                <div class="min-h-12 rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-sm py-gutter-sm flex items-center justify-center peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Both days</span>
+                </div>
+              </label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div id="transport-saved" class="hidden rounded-lg bg-success-container text-on-success-container p-gutter-lg flex items-center gap-gutter-md border border-success">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check_circle</span>
+          <span class="font-body text-body-md" data-design-text-token="body-md">Your Kasoa Old Market transport request has been saved.</span>
+        </div>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center min-h-12 w-full px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Save Transport Request</span>
+        </button>
+      </form>
+    </main>
+
+    <!-- Attendee Bottom Navigation -->
+    <nav aria-label="Attendee navigation" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-surface border-t border-outline-variant">
+      <div class="grid grid-cols-5">
+        <a href="../attendee-home/AttendeeHome.html" class="flex flex-col items-center justify-center min-h-16 py-gutter-xs text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+        </a>
+        <a href="../attendee-registration/AttendeeRegistration.html" class="flex flex-col items-center justify-center min-h-16 py-gutter-xs text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">how_to_reg</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Register</span>
+        </a>
+        <a href="../transportation-request/TransportationRequest.html" aria-current="page" class="flex flex-col items-center justify-center min-h-16 py-gutter-xs text-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">directions_bus</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Transport</span>
+        </a>
+        <a href="../ask-pastor-esi/AskPastorEsi.html" class="flex flex-col items-center justify-center min-h-16 py-gutter-xs text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">forum</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Ask Esi</span>
+        </a>
+        <a href="../welcome-landing/WelcomeLanding.html" class="flex flex-col items-center justify-center min-h-16 py-gutter-xs text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+
+</body></html>

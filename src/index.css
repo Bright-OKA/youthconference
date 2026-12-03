@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #002D92;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #1A44B8;
+  --color-on-primary-container: #FFFFFF;
+  --color-secondary: #7B5800;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #FEBF34;
+  --color-on-secondary-container: #271900;
+  --color-tertiary: #691F00;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #FFDBCF;
+  --color-on-tertiary-container: #380D00;
+  --color-background: #FFFFFF;
+  --color-on-background: #0B1A3D;
+  --color-surface: #FFFFFF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F4F6FA;
+  --color-surface-container: #EAEEF6;
+  --color-surface-container-high: #E2E7F3;
+  --color-on-surface: #0B1A3D;
+  --color-on-surface-variant: #444653;
+  --color-outline: #747685;
+  --color-outline-variant: #D5DAE6;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+
+  --font-display: "Red Hat Text", sans-serif;
+  --font-headline: "Red Hat Text", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color: var(--color-on-surface);
+    background-color: var(--color-surface);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

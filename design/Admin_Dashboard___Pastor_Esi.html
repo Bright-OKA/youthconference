@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — Pastor Esi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="aff8cfd832c110a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#002D92',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#1A44B8',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#7B5800',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FEBF34',
+        'on-secondary-container': '#271900',
+        'tertiary': '#691F00',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFDBCF',
+        'on-tertiary-container': '#380D00',
+        'background': '#FFFFFF',
+        'on-background': '#0B1A3D',
+        'surface': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F6FA',
+        'surface-container': '#EAEEF6',
+        'surface-container-high': '#E2E7F3',
+        'on-surface': '#0B1A3D',
+        'on-surface-variant': '#444653',
+        'outline': '#747685',
+        'outline-variant': '#D5DAE6',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-surface flex flex-col pb-24">
+    <!-- Admin Header -->
+    <header class="sticky top-0 z-20 px-page-margin py-gutter-md flex items-center justify-between border-b border-outline-variant bg-primary text-on-primary">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-headline text-title-md">
+          PE
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">Pastor Esi</span>
+          <span class="font-label text-label-sm text-on-primary/80" data-design-text-token="label-sm">Conference Admin</span>
+        </div>
+      </div>
+      <a href="../welcome-landing/WelcomeLanding.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">
+        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">logout</span>
+        <span data-design-text-token="label-sm">Exit</span>
+      </a>
+    </header>
+
+    <!-- Admin Horizontal Section Nav -->
+    <nav aria-label="Admin sections" class="px-page-margin py-gutter-sm border-b border-outline-variant bg-surface-container-low overflow-x-auto">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="#" aria-current="page" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm shrink-0">Dashboard</a>
+        <a href="#recent-registrations" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-sm shrink-0">Registrations</a>
+        <a href="#attendance-chart" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-sm shrink-0">Attendance</a>
+        <a href="#transport-summary" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-sm shrink-0">Transport</a>
+        <a href="#pending-qa" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-sm shrink-0">Q&amp;A</a>
+        <a href="#export-excel" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-sm shrink-0">Reports</a>
+      </div>
+    </nav>
+
+    <main class="flex-1 flex flex-col gap-gutter-xl px-page-margin py-gutter-lg">
+      <!-- Critical Excel Export CTA -->
+      <section id="export-excel" class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Conference Overview</h1>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">4-sheet .xlsx report ready</p>
+        </div>
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="document.getElementById(&#39;export-toast&#39;).classList.remove(&#39;hidden&#39;)" class="inline-flex items-center justify-center gap-gutter-xs min-h-12 px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-primary-container shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+          <span data-design-text-token="label-md">Export Excel</span>
+        </button>
+      </section>
+
+      <div id="export-toast" class="hidden rounded-lg bg-success-container text-on-success-container p-gutter-md flex items-center gap-gutter-sm border border-success">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">table_view</span>
+        <span class="font-body text-body-md" data-design-text-token="body-md">Generated Kasoa_Youth_Conference_2026.xlsx (4 sheets).</span>
+      </div>
+
+      <!-- Primary KPI Grid -->
+      <section class="grid grid-cols-2 gap-gutter-md">
+        <article class="col-span-2 bg-primary text-on-primary rounded-lg p-gutter-lg flex items-center justify-between">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-primary/80" data-design-text-token="label-md">Total Registered Members</span>
+            <span class="font-display text-display-lg-mobile tabular-nums" data-design-text-token="display-lg-mobile">348</span>
+          </div>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">+24 today</span>
+        </article>
+
+        <article class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Day 1 Attendance</span>
+          <span class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">286</span>
+          <span class="font-body text-label-sm text-primary" data-design-text-token="label-sm">54 Day 1 Only</span>
+        </article>
+
+        <article class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Day 2 Attendance</span>
+          <span class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">294</span>
+          <span class="font-body text-label-sm text-primary" data-design-text-token="label-sm">62 Day 2 Only</span>
+        </article>
+
+        <article class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Both Days</span>
+          <span class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">232</span>
+          <span class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">66.7% of total</span>
+        </article>
+
+        <article class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Unanswered Q&amp;A</span>
+          <span class="font-headline text-headline-lg text-warning tabular-nums" data-design-text-token="headline-lg">7</span>
+          <span class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Needs Pastor Esi</span>
+        </article>
+      </section>
+
+      <!-- Attendance Distribution Chart -->
+      <section id="attendance-chart" class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Attendance Distribution</h2>
+          <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">348 total</span>
+        </div>
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-label text-label-sm">
+              <span class="text-on-surface">Both Days</span>
+              <span class="text-primary tabular-nums">232 (67%)</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-surface-container-high overflow-hidden">
+              <div class="h-full bg-primary rounded-full" style="width: 67%;"></div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-label text-label-sm">
+              <span class="text-on-surface">Day 2 Only</span>
+              <span class="text-secondary tabular-nums">62 (18%)</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-surface-container-high overflow-hidden">
+              <div class="h-full bg-secondary-container rounded-full" style="width: 18%;"></div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-label text-label-sm">
+              <span class="text-on-surface">Day 1 Only</span>
+              <span class="text-on-surface-variant tabular-nums">54 (15%)</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-surface-container-high overflow-hidden">
+              <div class="h-full bg-primary-container rounded-full" style="width: 15%;"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Transportation Summary (Kasoa Old Market) -->
+      <section id="transport-summary" class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Kasoa Old Market Transport</h2>
+          <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">directions_bus</span>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Requests</span>
+            <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">164</span>
+          </div>
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Total Seats Needed</span>
+            <span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">198</span>
+          </div>
+        </div>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          Top reason: <strong>More affordable (64%)</strong> · <strong>Travel with youth (48%)</strong>
+        </p>
+      </section>
+
+      <!-- Recent Registrations with Search -->
+      <section id="recent-registrations" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Recent Registrations</h2>
+          <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">View all 348</span>
+        </div>
+
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined text-on-surface-variant text-title-lg absolute left-gutter-lg pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search name, phone, or area..." class="w-full min-h-12 pl-12 pr-gutter-lg rounded-full bg-surface-container-low border border-outline-variant text-body-md placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none">
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Kwame Boateng</span>
+              <span class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">024 812 4901 · Kasoa CP · Bus (1 seat)</span>
+            </div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Both Days</span>
+          </article>
+
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Abena Osei</span>
+              <span class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">055 304 1182 · Galilea · Own transport</span>
+            </div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container text-on-surface font-label text-label-sm shrink-0" data-design-text-token="label-sm">Day 1</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- Pending Questions for Pastor Esi -->
+      <section id="pending-qa" class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Pending Questions (7)</h2>
+        <article class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between">
+            <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">Anonymous · Spiritual Growth</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm" data-design-text-token="label-sm">Pending</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">How can I stay consistent in prayer after the conference ends?</p>
+          <div class="flex justify-end pt-gutter-xs">
+            <button type="button" class="min-h-10 px-gutter-lg rounded-full bg-primary text-on-primary font-label text-label-md">Reply &amp; Publish</button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Admin Bottom Navigation (5 primary + quick links above) -->
+    <nav aria-label="Admin bottom navigation" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-surface border-t border-outline-variant">
+      <div class="grid grid-cols-5">
+        <a href="#" aria-current="page" class="flex flex-col items-center justify-center min-h-16 py-gutter-xs text-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Dashboard</span>
+        </a>
+        <a href="#recent-registrations" class="flex flex-col items-center justify-center min-h-16 py-gutter-xs text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">group</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Members</span>
+        </a>
+        <a href="#transport-summary" class="flex flex-col items-center justify-center min-h-16 py-gutter-xs text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">directions_bus</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Transport</span>
+        </a>
+        <a href="#pending-qa" class="flex flex-col items-center justify-center min-h-16 py-gutter-xs text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">forum</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Q&amp;A</span>
+        </a>
+        <a href="#export-excel" class="flex flex-col items-center justify-center min-h-16 py-gutter-xs text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">table_view</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Reports</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+
+</body></html>
